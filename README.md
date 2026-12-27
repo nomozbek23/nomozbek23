@@ -45,7 +45,7 @@ Building practical web apps, clean interfaces, and developer workflows.
 - **Document trade-offs** — short notes on why a stack or schema was chosen.
 
 ---
-
+![banner](https://capsule-render.vercel.app/api?type=waving&color=gradient&height=200&text=Salom!&fontSize=60&animation=fadeIn)
 ## 📬 Connect
 
 - **GitHub:** `https://github.com/nomozbek23`
