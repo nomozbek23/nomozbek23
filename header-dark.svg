@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 300" width="960" height="300" font-family="Segoe UI,Helvetica,Arial,Apple SD Gothic Neo,Malgun Gothic,sans-serif">
+<style>
+.in{animation:in .9s cubic-bezier(.2,.8,.2,1) both}@keyframes in{from{opacity:0;transform:translateY(28px)}}
+.r{opacity:0;animation:r 9s infinite}@keyframes r{0%{opacity:0;transform:translateY(14px)}5%,30%{opacity:1;transform:translateY(0)}35%,100%{opacity:0;transform:translateY(-14px)}}
+.s{animation:s 14s linear infinite;transform-origin:780px 150px}@keyframes s{to{transform:rotate(360deg)}}
+.p{stroke-dasharray:90 910;animation:p 5s linear infinite}@keyframes p{to{stroke-dashoffset:-1000}}
+.g{animation:g 3s ease-in-out infinite alternate}@keyframes g{from{opacity:.05}to{opacity:.2}}
+</style>
+<clipPath id="c"><rect width="960" height="300" rx="20"/></clipPath><g clip-path="url(#c)">
+<rect width="960" height="300" fill="#0b0f17"/><g stroke="#1e293b"><path d="M0 0V300"/><path d="M48 0V300"/><path d="M96 0V300"/><path d="M144 0V300"/><path d="M192 0V300"/><path d="M240 0V300"/><path d="M288 0V300"/><path d="M336 0V300"/><path d="M384 0V300"/><path d="M432 0V300"/><path d="M480 0V300"/><path d="M528 0V300"/><path d="M576 0V300"/><path d="M624 0V300"/><path d="M672 0V300"/><path d="M720 0V300"/><path d="M768 0V300"/><path d="M816 0V300"/><path d="M864 0V300"/><path d="M912 0V300"/><path d="M960 0V300"/></g>
+<circle class="g" cx="780" cy="150" r="130" fill="#38bdf8"/>
+<g fill="none" stroke="#38bdf8" stroke-width="2"><g class="s" style="animation-duration:8s;animation-direction:normal"><circle cx="780" cy="150" r="45" stroke-dasharray="135 45"/><circle cx="825" cy="150" r="6" fill="#38bdf8"/></g><g class="s" style="animation-duration:13s;animation-direction:reverse"><circle cx="780" cy="150" r="78" stroke-dasharray="234 78"/><circle cx="858" cy="150" r="6" fill="#38bdf8"/></g><g class="s" style="animation-duration:18s;animation-direction:normal"><circle cx="780" cy="150" r="112" stroke-dasharray="336 112"/><circle cx="892" cy="150" r="6" fill="#38bdf8"/></g></g>
+<text class="in" x="56" y="80" font-size="18" letter-spacing="4" fill="#8b98a9">NOLAN · 명하준</text>
+<text class="in" style="animation-delay:.2s" x="52" y="148" font-size="54" font-weight="800" fill="#f1f5f9">Fayziev Nomozbek</text>
+<text class="r" style="animation-delay:0s" x="56" y="222" font-size="24" fill="#38bdf8">AI Engineering student</text><text class="r" style="animation-delay:3s" x="56" y="222" font-size="24" fill="#38bdf8">Web Developer · Node.js &amp; TypeScript</text><text class="r" style="animation-delay:6s" x="56" y="222" font-size="24" fill="#38bdf8">Team leader · ships on time</text>
+<rect class="p" x="1" y="1" width="958" height="298" rx="20" fill="none" stroke="#38bdf8" stroke-width="3" pathLength="1000"/>
+</g></svg>
