@@ -1,4 +1,6 @@
 ## Hi there 👋
+<img width="900" height="220" alt="image" src="https://github.com/user-attachments/assets/4124f861-bd4b-4328-912e-92f237274663" />
+
 
 <div align="center">
 
