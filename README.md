@@ -65,3 +65,5 @@ Here are some ideas to get you started:
 - ⚡ Fun fact: ...
 -->
 ![banner](https://capsule-render.vercel.app/api?type=rect&color=0f172a&height=150&text=Backend%20Developer&fontColor=38bdf8&animation=twinkling)
+
+![snake](https://raw.githubusercontent.com/nomozbek23/nomozbek23/output/snake.svg)
