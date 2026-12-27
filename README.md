@@ -34,7 +34,7 @@ Building practical web apps, clean interfaces, and developer workflows.
 - **Frontend & UI:** HTML5, CSS3, Bootstrap, JavaScript, Google Fonts
 - **Design & Prototyping:** Figma, Penpot
 - **Tooling & AI:** Git, GitHub, OpenAI Codex, Python
-
+![typing](https://readme-typing-svg.demolab.com?font=Fira+Code&size=28&center=true&vCenter=true&width=600&lines=Salom+👋;Backend+dasturchiman;Node.js+va+TypeScript)
 ---
 
 ## 🧭 How I Build
@@ -45,7 +45,7 @@ Building practical web apps, clean interfaces, and developer workflows.
 - **Document trade-offs** — short notes on why a stack or schema was chosen.
 
 ---
-![banner](https://capsule-render.vercel.app/api?type=waving&color=gradient&height=200&text=Salom!&fontSize=60&animation=fadeIn)
+![banner](https://capsule-render.vercel.app/api?type=waving&color=gradient&height=200&text=HELLO_WORLD!&fontSize=60&animation=fadeIn)
 ## 📬 Connect
 
 - **GitHub:** `https://github.com/nomozbek23`
