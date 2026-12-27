@@ -22,7 +22,7 @@ Building practical web apps, clean interfaces, and developer workflows.
 
 | Project | What it does | Stack | Links |
 | :--- | :--- | :--- | :--- |
-| **reja** | Backend server & task/planning architecture with cloud DB access rules | `Node.js` `MongoDB Atlas` `GitHub` |(https://github.com/nomozbek23/nomozbek23.git) |
+| **reja** | Backend server & task/planning architecture with cloud DB access rules | `Node.js` `MongoDB Atlas` `GitHub` |[(https://github.com/nomozbek23/nomozbek23.git)](https://github.com/nomozbek23/reja.git) |
 | **Design Systems** | Component libraries & interactive prototypes for web products | `Figma` `Penpot` | [Specs](#) |
 | **한국어 club (Koreys tili oʻquv markazi)** | Digital presence & local discovery assets for a Korean language center | `Web` `Google Business Profile` | [Profile](#) |
 
